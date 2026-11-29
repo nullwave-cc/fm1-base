@@ -160,7 +160,7 @@ APP_DIR holds the app (app.h, app.c, its sources) and its fm1.toml:
                              package is for the host's own write (tools/fm1_resources.py, fm1_install.py and the
                              installer page: a region there already answers at once); the host and web builds have it
                              compiled in. resources_what (and
-                             resources_what_ja): what it holds, in the installer's words ("the 909 cymbals")
+                             resources_what_es): what it holds, in the installer's words ("the 909 cymbals")
   companion = true           the companion services over USB (FM1B_COMPANION: device/companion.c, docs/COMPANION.md;
                              tools/fm1_companion.py): what the firmware is and has, its files and its parameters, for
                              the site's companion/ page or a tool; the browser emulator gets its part "port" with it

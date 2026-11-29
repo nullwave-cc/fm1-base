@@ -174,7 +174,7 @@ def main(app, pkg, version, out):
     repo = conf.get("repo", "")
     credits = conf.get("credits", "")
     for key, val in (("RES", conf.get("resources_what", "{{NAME}}'s data")),   # (fm1.toml: what the resource
-                     ("RES_JA", conf.get("resources_what_ja", "{{NAME}} のデータ")),   # region holds, in the page's words)
+                     ("RES_ES", conf.get("resources_what_es", "los datos de {{NAME}}")),   # region holds, in the page's words)
                      ("NAME", conf["name"]), ("REPO", repo), ("REPO_SHORT", re.sub(r"^https?://", "", repo)),
                      ("LICENSE", conf.get("licence", "MPL-2.0")), ("CREDITS", " " + credits if credits else "")):
         html = html.replace("{{" + key + "}}", val)
